@@ -6,7 +6,7 @@ Ingeniero Mecánico · MSc Ingeniería Industrial · Desarrollador IA & Automati
 🇺🇸 English
 17 years of cross-sector experience in mechanical engineering, industrial operations, and university teaching — now building AI and automation solutions from scratch.
 I combine deep domain expertise in thermofluids, maintenance management, and process optimization with hands-on development of machine learning models, RAG systems, and intelligent automation workflows.
-Currently focused on remote roles where technical depth and bilingual communication (C2 English) create real value.
+Currently focused on remote roles where technical depth and bilingual communication (C1 English) create real value.
 🚀 Featured Projects
 Project	Description	Stack	Live
 🔬 Obesity Risk Predictor	ML model that estimates future obesity risk and projected weight using demographic, anthropometric, and metabolic indicators	Python · Gradient Boosting · Random Forest · Render	▶ Open
@@ -43,7 +43,7 @@ Proyecto	Descripción	Stack	Demo
 🎓 MSc Ingeniería Industrial — Summa Cum Laude
 ⚙️ 17 años en mantenimiento industrial, operaciones y docencia universitaria (termofluidos, Lean, SPC)
 🤖 IA/ML: Bootcamp IA MinTIC (159h) · Alura LATAM Oracle Next Education · Avanzatec (Cisco)
-🌎 Bilingüe español/inglés — certificación C2
+🌎 Bilingüe español/inglés — certificación C1
 🪪 Matrícula Profesional Ingeniero Mecánico — Colombia (MP CN230-164245)
 ---
 Always building · Siempre construyendo
